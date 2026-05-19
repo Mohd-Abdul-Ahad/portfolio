@@ -126,6 +126,22 @@ const ServicesSection = () => {
         </svg>
       ),
     },
+    {
+      title: "And Much More...",
+      description:
+        "Need something unique? From dashboards to booking systems, portfolios, SaaS apps, communities, automation, and anything you imagine — I can build it.",
+      icon: (
+        <svg viewBox="0 0 24 24" fill="none">
+          <path
+            d="M12 5V19M5 12H19M7 7L17 17M17 7L7 17"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </svg>
+      ),
+    },
   ];
 
   const sectionRef = useRef(null);
@@ -135,14 +151,14 @@ const ServicesSection = () => {
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            entry.target.classList.add('in-view');
+            entry.target.classList.add("in-view");
             observer.unobserve(entry.target);
           }
         });
       },
       {
         threshold: 0.1,
-      }
+      },
     );
 
     if (sectionRef.current) {
@@ -184,4 +200,3 @@ const ServicesSection = () => {
 };
 
 export default ServicesSection;
-

@@ -6,15 +6,37 @@ const ProjectsSection = () => {
     {
       title: "Tuner Life Style",
       description: "Live",
-      imageUrl: "/thumbnail1.png", // assuming thumbnail1.png is in the public folder
+      imageUrl: "/thumbnail1.png",
     },
+    {
+      title: "Pizzeria Bianco",
+      description: "Live",
+      imageUrl:
+        "https://s.wordpress.com/mshots/v1/https://pizzeriabianco.com?w=1200",
+    },
+    {
+      title: "BurmaBurma",
+      description: "Live",
+      imageUrl:
+        "https://s.wordpress.com/mshots/v1/https://burmaburma.in?w=1200",
+    },
+  {
+      title: "Studio Lotus",
+      description: "Live",
+      imageUrl: "https://s.wordpress.com/mshots/v1/https://www.studiolotus.in/?w=1200",
+    },
+    {
+      title: "IDentals",
+      description: "Live",
+      imageUrl: "https://s.wordpress.com/mshots/v1/https://identals.in/?w=1200",
+    },
+
     {
       title: "Law Firm Website",
       description: "Upcoming",
       imageUrl:
         "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
     },
-    // Add more projects here as needed
   ];
 
   const sectionRef = useRef(null);
@@ -31,7 +53,7 @@ const ProjectsSection = () => {
       },
       {
         threshold: 0.1,
-      }
+      },
     );
 
     if (sectionRef.current) {
